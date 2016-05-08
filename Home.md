@@ -6,6 +6,7 @@ This project is a robot that is controlled from a PC via serial bluetooth. The r
 ![robot](https://github.com/campbeb6/Bluetooth_Robot/blob/master/wiki_images/Robot.png?raw=true)
 
 Table of Contents:
+
 1.[Description](https://github.com/campbeb6/Bluetooth_Robot/wiki/Project-Description)
 
 2.[Video Demo](https://github.com/campbeb6/Bluetooth_Robot/wiki/Demonstration) 
