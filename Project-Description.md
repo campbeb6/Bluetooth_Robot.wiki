@@ -1,1 +1,1 @@
-he
+This project is a robot that can be controlled from any device that can send serial bluetooth data. Currently, it is configured to be controlled from a PC using a processing sketch as a Graphical User Interface. Through the GUI, the user can create a list of instructions for the robot to complete in order. On a user signal, the instructions are sent to the robot from the PC with roughly half-second intervals between each instruction. The user can run a program multiple times in a row, or they can reset the program.
