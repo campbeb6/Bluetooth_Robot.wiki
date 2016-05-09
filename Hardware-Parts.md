@@ -32,7 +32,7 @@ The inputs and outputs of the bluetooth serial chip can easily be seen in the im
 *** 
 ### Arduino Mega
 ![arduino](https://github.com/campbeb6/Bluetooth_Robot/blob/master/wiki_images/arduino2.jpg?raw=true)
-The arduino mega is the main controller of the robot. It recieves the data from the bluetooth module and wheel encoders, and processes that data to know what signals to send to the motor driver. The data IO pins can easily be seen in the image above. 
+The arduino mega is the main controller of the robot. It recieves the data from the bluetooth module and wheel encoders, and processes that data to know what signals to send to the motor driver. It is powered by a 4AA in series through the barrel plug. The data IO pins can easily be seen in the image above. 
 
 From left to right:
 * grey wire: (left wheel encoder, interrupt2, pin 21)
