@@ -13,14 +13,16 @@ This project is a robot that is controlled from a PC via serial bluetooth. The r
 
 3.[Video Demo](https://github.com/campbeb6/Bluetooth_Robot/wiki/Demonstration) 
 
-4.[Parts and Circuit](https://github.com/campbeb6/Bluetooth_Robot/wiki/Hardware-Parts-and-Circuit-Diagram)
+4.[Parts](https://github.com/campbeb6/Bluetooth_Robot/wiki/Hardware-Parts-and-Circuit-Diagram)
 
-5.[Interface](https://github.com/campbeb6/Bluetooth_Robot/wiki/Interface)
+5.[Circuit Diagram](https://github.com/campbeb6/Bluetooth_Robot/wiki/Circuit-Diagram)
 
-6.[Software: Robot](https://github.com/campbeb6/Bluetooth_Robot/wiki/Software:-Robot)
+6.[Interface](https://github.com/campbeb6/Bluetooth_Robot/wiki/Interface)
 
-7.[Software: PC](https://github.com/campbeb6/Bluetooth_Robot/wiki/Software:-PC)
+7.[Software: Robot](https://github.com/campbeb6/Bluetooth_Robot/wiki/Software:-Robot)
 
-8.[Added Value](https://github.com/campbeb6/Bluetooth_Robot/wiki/Added-Value)
+8.[Software: PC](https://github.com/campbeb6/Bluetooth_Robot/wiki/Software:-PC)
 
-9.[References](https://github.com/campbeb6/Bluetooth_Robot/wiki/References)
+9.[Added Value](https://github.com/campbeb6/Bluetooth_Robot/wiki/Added-Value)
+
+10.[References](https://github.com/campbeb6/Bluetooth_Robot/wiki/References)
