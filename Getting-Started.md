@@ -2,7 +2,8 @@
 Parts you will need are described here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/Hardware-Parts)
 
 Where you can buy them is shown here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/References)
-Note: wires and mounting hardware, and Arduino external power source not shown.
+
+Note: wires, mounting hardware, and Arduino external power source not shown.
 
 Circuit Diagram is here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/Circuit-Diagram)
 
