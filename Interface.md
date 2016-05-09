@@ -1,4 +1,4 @@
-A demonstration of the use of this interface can be found here: [LINK](A demonstration of the use of this interface can be found here: )
+A demonstration of the use of this interface can be found here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/Demonstration)
 ***
 ![interface](https://github.com/campbeb6/Bluetooth_Robot/blob/master/wiki_images/Interface.png?raw=true)
 
