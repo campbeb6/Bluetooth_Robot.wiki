@@ -66,7 +66,7 @@ void getOperation(){
 }
 ```
 
-This method determines if a button is pressed using the location and size of each of the buttons, if a button is pressed, the buttons number is saved in ```int op```. Buttons 1-4 are the four directional buttons for the simplistic reasons. See [Robot Code Breakdown](https://github.com/campbeb6/Bluetooth_Robot/wiki/Software:-Robot). The ```handleOp()``` function is a helper method that handles all of the conditions:
+This method determines if a button is pressed using the location and size of each of the buttons along with the mouse data. If a button is pressed, the buttons number is saved in ```int op```. Buttons 1-4 are the four directional buttons for the simplistic reasons. See [Robot Code Breakdown](https://github.com/campbeb6/Bluetooth_Robot/wiki/Software:-Robot). The ```handleOp()``` function is a helper method that handles all of the conditions:
 ```processing
 void handleOp(int op){
    if(op == 5 && state == STOPPED){
