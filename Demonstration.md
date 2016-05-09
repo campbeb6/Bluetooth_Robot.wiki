@@ -1,1 +1,3 @@
 ##[VIDEO LINK](https://www.youtube.com/watch?v=zHg0QNXBrWY&feature=youtu.be)
+***
+One thing I forgot to demonstrate in the video was the ability to add to the current program saved in the GUI. When the GUI is in the stopped state, the user can add instructions to the current program. The user can only add to the program if the system is in the stopped state. If the system is in the stopped state, and the stop button is pressed again, the program is reset, and the user can write a new program.
