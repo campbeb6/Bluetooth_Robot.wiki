@@ -27,7 +27,7 @@ The 3-screw port in the bottom left of the image is the main power port. In this
 The wheel encoders used for this project are infared break beam sensors connected to a breadboard. It has a 5V input(green), ground(blue), and output(purple). The output is a digital HIGH when the beam is not broken, and a digital LOW, when the beam is broken by the encoder disks. The encoder sensors are connected to the 5V and Vin pins of the arduino for power. The output pins are connected to interrupts 2 and 3 on the Arduino(pins 21 and 20 respectively). They are connected to the interrupt pins so the distance each wheel has travelled can be tracked while the program is still running. The view of the encoder disks and breakbeam sensors can be seen in the image below.
 ![encoder2](https://github.com/campbeb6/Bluetooth_Robot/blob/master/wiki_images/encoder2.jpg?raw=true)
 ***
-### HC-05 Serial Bluetooth module
+### HC-06 Serial Bluetooth module
 ![bluetooth](https://github.com/campbeb6/Bluetooth_Robot/blob/master/wiki_images/bluetooth.jpg?raw=true)
 The inputs and outputs of the bluetooth serial chip can easily be seen in the image above. The VCC pin on the chip is connected to the 5V out pin on the motor driver because the power pins on the arduino were used by the wheel encoder chips. The bluetooth chip is set at a default baud rate of 9600. The Tx and Rx pins on the chip are connected to the Rx0 and Tx0 pins on the Arduino respectively.  The bluetooth module recieves serial data from the PC and immediately relays it to the Arduino. 
 *** 
