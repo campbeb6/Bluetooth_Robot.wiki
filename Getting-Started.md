@@ -16,3 +16,5 @@ Circuit Diagram is here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki
 6. Make sure Serial port name is correct in [final_processing.pde](https://github.com/campbeb6/Bluetooth_Robot/blob/master/Added_Value/final_processing/final_processing.pde)
 7. Power up robot.
 8. Run processing sketch
+
+See it in action: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/Demonstration)
