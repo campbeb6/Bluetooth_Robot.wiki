@@ -7,3 +7,5 @@ Points of emphasis:
 * The current state of the interface is displayed in box in the middle of the arrows
 * The program can be "paused" while it is running a program, this prevents the program from sending the next instruction to the robot if the "play" button is pressed again by the user, the program continues executing
 * The current program loaded is displayed in the first row of arrows, to reset the program, the "stop" button must be pressed while the interface is already in the stopped state
+
+My 6-year-old cousin was able to learn how to use this interface in a few minutes, and I felt it really served the purpose well.
