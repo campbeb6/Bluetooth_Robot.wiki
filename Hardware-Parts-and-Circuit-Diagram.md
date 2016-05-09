@@ -1,4 +1,6 @@
 Links to buy all of these parts can be found here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/References)
+
+The circuit diagram can be found here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/Circuit-Diagram)
 ### Robot kit
 Includes:
 * Acrylic body
@@ -41,6 +43,15 @@ From left to right:
 * yellow and blue: (right wheel directional, pins6-7, PWM capable but not necessary)
 * green: (left wheel directional, pins10-11, PWM capable but not necessary)
 * purple: (left wheel speed, pin 12, PWM capable)
+
+Not shown are the power and ground pins
+
+Arduino code breakdown can be found here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/Software:-Robot)
+***
+###PC 
+The PC takes user input via the GUI and sends the appropriate instructions to the robot, the PC determines when the instructions are executed, and the robot executes the instructions as soon as it receives them. 
+
+PC code breakdown can be found here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/Software:-PC)
 
 
   
