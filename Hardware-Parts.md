@@ -2,6 +2,7 @@ Links to buy all of these parts can be found here: [LINK](https://github.com/cam
 
 The circuit diagram can be found here: [LINK](https://github.com/campbeb6/Bluetooth_Robot/wiki/Circuit-Diagram)
 ### Robot kit
+![robot](http://ecx.images-amazon.com/images/I/51Bz41bRg1L.jpg)
 Includes:
 * Acrylic body
 * 2-DC motors with gearboxes
