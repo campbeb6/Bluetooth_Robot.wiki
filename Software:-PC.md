@@ -94,7 +94,7 @@ void handleOp(int op){
 }
 ```
 
-The draw() method in processing is similar to the loop() method in arduino language. Here we loop through the code, checking 2 things, if the mouse has been clicked, and if the state is "RUNNING". if the mouse is clicked, then we need to check if it hit a button and all of our conditions, if the state is "RUNNING", we need to check if we can send our next instruction from the ```operations``` ArrayList to the robot. sendValue is shown in the Serial section below:
+The draw() method in processing is similar to the loop() method in arduino language. Here we loop through the code, checking 2 things, if the mouse has been clicked, and if the state is "RUNNING". if the mouse is clicked, then we need to check if it hit a button and all of our conditions, if the state is "RUNNING", we need to check if we can send our next instruction from the ```operations``` ArrayList to the robot. ```sendValue()``` is shown in the Serial section below:
 ```processing
 void draw(){  
   drawState();
