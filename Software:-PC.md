@@ -158,7 +158,7 @@ Helper methods found [here](https://github.com/campbeb6/Bluetooth_Robot/blob/mas
 void drawButtons(){
 ```
 
-draws the "buttons" that the user uses to control the interface. These bounds of theses buttons are represented by a white rectangle. The buttons' shapes are drawn on top of their buttons, the shapes are stored as .svg files in the [data](https://github.com/campbeb6/Bluetooth_Robot/tree/master/Added_Value/final_processing/data) folder, and are loaded into PShape objects when the GUI starts up:
+draws the "buttons" that the user uses to control the interface. These bounds of theses buttons are represented by a white rectangle, and their locations and size are stored in Global variables. The buttons' shapes are drawn on top of their buttons, the shapes are stored as .svg files in the [data](https://github.com/campbeb6/Bluetooth_Robot/tree/master/Added_Value/final_processing/data) folder, and are loaded into PShape objects when the GUI starts up:
 
 ```processing
 PShape play;
@@ -171,6 +171,8 @@ The current "program" and "operations" global ArrayLists are drawn using:
 void drawProgram(){
 void drawOpList(){
 ```
+
+These methods are called whenever the lists change, and are necessary so the user can have feedback on what is going on within the GUI.
 ***
  
 
